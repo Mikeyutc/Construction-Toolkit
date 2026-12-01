@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction ToolKit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Construction ToolKit</h1>
+        <p>Bộ công cụ hỗ trợ tính toán xây dựng</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Xin chào!</h2>
+            <p>Hãy chọn thông số để bắt đầu tính toán.</p>
+        </section>
+
+        <section class="calculator">
+            <h2>Tính diện tích và thể tích</h2>
+
+            <div class="input-group">
+                <label for="length">Chiều dài (m)</label>
+                <input type="number" id="length"
+                    placeholder="Nhập chiều dài">
+            </div>
+
+            <div class="input-group">
+                <label for="width">Chiều rộng (m)</label>
+                <input type="number" id="width"
+                    placeholder="Nhập chiều rộng">
+            </div>
+
+            <div class="input-group">
+                <label for="height">Chiều cao (m)</label>
+                <input type="number" id="height"
+                    placeholder="Nhập chiều cao">
+            </div>
+
+            <div class="buttons">
+                <button onclick="calculate()">
+                    Tính toán
+                </button>
+
+                <button class="reset" onclick="resetForm()">
+                    Làm mới
+                </button>
+            </div>
+
+            <div id="result">
+                Kết quả sẽ hiển thị tại đây.
+            </div>
+        </section>
+       <section class="calculator">
+    <h2>Tính khối lượng bê tông</h2>
+
+    <label>Thể tích bê tông (m³):</label>
+    <input type="number" id="concreteVolume"
+           placeholder="Nhập thể tích">
+
+    <label>Khối lượng riêng (kg/m³):</label>
+    <input type="number" id="concreteDensity" value="2400">
+
+    <button onclick="calculateConcrete()">
+        Tính khối lượng
+    </button>
+
+    <div id="concreteResult">
+        Kết quả sẽ hiển thị tại đây
+    </div>
+</section>
+<section class="calculator">
+    <h2>Tính khối lượng thép xây dựng</h2>
+
+    <label>Đường kính thép (mm):</label>
+    <input type="number" id="steelDiameter"
+           placeholder="Ví dụ: 12">
+
+    <label>Chiều dài mỗi thanh (m):</label>
+    <input type="number" id="steelLength"
+           placeholder="Ví dụ: 12">
+
+    <label>Số lượng thanh:</label>
+    <input type="number" id="steelQuantity"
+           placeholder="Ví dụ: 10">
+
+    <button onclick="calculateSteel()">
+        Tính khối lượng thép
+    </button>
+
+    <div id="steelResult">
+        Kết quả sẽ hiển thị tại đây
+    </div>
+</section>
+<section class="calculator">
+    <h2>Tính chi phí vật liệu xây dựng</h2>
+
+    <h3>Vật liệu 1</h3>
+    <label>Tên vật liệu:</label>
+    <input type="text" id="material1" placeholder="Ví dụ: Xi măng">
+
+    <label>Số lượng:</label>
+    <input type="number" id="quantity1" placeholder="Nhập số lượng">
+
+    <label>Đơn giá (VNĐ):</label>
+    <input type="number" id="price1" placeholder="Nhập đơn giá">
+
+    <h3>Vật liệu 2</h3>
+    <label>Tên vật liệu:</label>
+    <input type="text" id="material2" placeholder="Ví dụ: Cát">
+
+    <label>Số lượng:</label>
+    <input type="number" id="quantity2" placeholder="Nhập số lượng">
+
+    <label>Đơn giá (VNĐ):</label>
+    <input type="number" id="price2" placeholder="Nhập đơn giá">
+
+    <h3>Vật liệu 3</h3>
+    <label>Tên vật liệu:</label>
+    <input type="text" id="material3" placeholder="Ví dụ: Đá">
+
+    <label>Số lượng:</label>
+    <input type="number" id="quantity3" placeholder="Nhập số lượng">
+
+    <label>Đơn giá (VNĐ):</label>
+    <input type="number" id="price3" placeholder="Nhập đơn giá">
+
+    <button onclick="calculateCost()">
+        Tính tổng chi phí
+    </button>
+
+    <div id="costResult">
+        Kết quả sẽ hiển thị tại đây
+    </div>
+</section>
+<section class="calculator" id="reportSection">
+    <h2>Tổng hợp và xuất báo cáo</h2>
+
+    <label>Tên công trình:</label>
+    <input type="text" id="projectName"
+           placeholder="Nhập tên công trình">
+
+    <button onclick="generateReport()">
+        Tổng hợp kết quả
+    </button>
+
+    <div id="reportResult">
+        Báo cáo sẽ hiển thị tại đây
+    </div>
+
+    <button onclick="printReport()" class="no-print">
+        In báo cáo / Lưu PDF
+    </button>
+</section>
+    </main>
+
+    <footer>
+        <p>Construction ToolKit © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
